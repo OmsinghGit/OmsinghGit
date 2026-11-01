@@ -9,7 +9,7 @@
 
 # 👋 Hi, I'm Om Singh Rathore
 
-### Software Engineering 
+### Software Engineering | Software QA Testing Intern @Coinslive
 
 Building intelligent software using **AI, scalable backend systems, Agentic AI, and modern web technologies.**
 
