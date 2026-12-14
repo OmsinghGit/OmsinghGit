@@ -161,7 +161,7 @@ Structured **Data Structures & Algorithms** repository containing patterns, note
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
 * 🧩 Solve **500+ DSA Problems**
 * 🤖 Build & Deploy **Production-Ready AI Applications**
